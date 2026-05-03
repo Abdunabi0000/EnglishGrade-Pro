@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="EnglishGrade Pro — Ingliz tili o'qituvchilari uchun topshiriqlarni baholash tizimi. AI yordamida avtomatik fikr-mulohaza." />
+  <meta name="keywords" content="EnglishGrade, ingliz tili, baholash, rubric, AI, o'quvchilar" />
+  <title>EnglishGrade Pro</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/src/styles/variables.css" />
+  <link rel="stylesheet" href="/src/styles/base.css" />
+  <link rel="stylesheet" href="/src/styles/components.css" />
+</head>
+<body>
+  <!-- Loader -->
+  <div id="app-loader" class="app-loader">
+    <div class="loader-logo">
+      <span class="loader-icon">📊</span>
+      <span class="loader-text">EnglishGrade Pro</span>
+    </div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+  </div>
+
+  <!-- App shell -->
+  <div id="app" class="app-shell" style="display:none;">
+    <!-- Sidebar navigation -->
+    <nav id="sidebar" class="sidebar" role="navigation" aria-label="Asosiy menu">
+      <div class="sidebar-header">
+        <span class="sidebar-logo-icon">📊</span>
+        <div class="sidebar-logo-text">
+          <span class="sidebar-title">EnglishGrade</span>
+          <span class="sidebar-subtitle">Pro</span>
+        </div>
+      </div>
+
+      <ul class="sidebar-menu" role="menubar">
+        <li role="none">
+          <a href="#dashboard" class="nav-link active" id="nav-dashboard" role="menuitem" aria-label="Dashboard">
+            <span class="nav-icon">🏠</span>
+            <span class="nav-label">Dashboard</span>
+          </a>
+        </li>
+        <li role="none">
+          <a href="#students" class="nav-link" id="nav-students" role="menuitem" aria-label="O'quvchilar">
+            <span class="nav-icon">👨‍🎓</span>
+            <span class="nav-label">O'quvchilar</span>
+          </a>
+        </li>
+        <li role="none">
+          <a href="#assignments" class="nav-link" id="nav-assignments" role="menuitem" aria-label="Topshiriqlar">
+            <span class="nav-icon">📝</span>
+            <span class="nav-label">Topshiriqlar</span>
+          </a>
+        </li>
+        <li role="none">
+          <a href="#grading" class="nav-link" id="nav-grading" role="menuitem" aria-label="Baholash">
+            <span class="nav-icon">⭐</span>
+            <span class="nav-label">Baholash</span>
+          </a>
+        </li>
+        <li role="none">
+          <a href="#reports" class="nav-link" id="nav-reports" role="menuitem" aria-label="Hisobotlar">
+            <span class="nav-icon">📈</span>
+            <span class="nav-label">Hisobotlar</span>
+          </a>
+        </li>
+      </ul>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-version">v1.0.0</div>
+      </div>
+    </nav>
+
+    <!-- Main content area -->
+    <main id="main-content" class="main-content" role="main">
+      <!-- Top header bar -->
+      <header class="top-bar" id="top-bar">
+        <button class="menu-toggle" id="menu-toggle" aria-label="Menyu ochish/yopish">☰</button>
+        <div class="top-bar-title" id="page-title">Dashboard</div>
+        <div class="top-bar-actions">
+          <span class="top-bar-date" id="current-date"></span>
+        </div>
+      </header>
+
+      <!-- Page content will be injected here -->
+      <div id="page-content" class="page-content"></div>
+    </main>
+  </div>
+
+  <!-- Global toast notifications -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Global modal -->
+  <div id="modal-overlay" class="modal-overlay hidden" role="dialog" aria-modal="true">
+    <div class="modal-box" id="modal-box">
+      <div class="modal-header">
+        <h2 class="modal-title" id="modal-title"></h2>
+        <button class="modal-close" id="modal-close" aria-label="Yopish">✕</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-footer" id="modal-footer"></div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

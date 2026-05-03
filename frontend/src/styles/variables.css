@@ -1,0 +1,119 @@
+/* ============================================
+   EnglishGrade Pro — CSS Variables (Design Tokens)
+   ============================================ */
+
+:root {
+  /* === Brand Colors === */
+  --color-primary:       #1D9E75;
+  --color-primary-dark:  #0F6E56;
+  --color-primary-light: #22B587;
+  --color-primary-bg:    #E1F5EE;
+  --color-primary-bg2:   #c8eedd;
+
+  /* === Semantic Colors === */
+  --color-success:       #3B6D11;
+  --color-success-bg:    #EAF4DC;
+  --color-warning:       #854F0B;
+  --color-warning-bg:    #FEF3E2;
+  --color-danger:        #A32D2D;
+  --color-danger-bg:     #FDECEC;
+  --color-info:          #185FA5;
+  --color-info-bg:       #E4EFFC;
+
+  /* === Neutral Colors === */
+  --color-white:         #FFFFFF;
+  --color-gray-50:       #F8FAFB;
+  --color-gray-100:      #F1F4F6;
+  --color-gray-200:      #E3E9ED;
+  --color-gray-300:      #C8D3DB;
+  --color-gray-400:      #9BAAB6;
+  --color-gray-500:      #6B7E8E;
+  --color-gray-600:      #4A5E6C;
+  --color-gray-700:      #2F3F4A;
+  --color-gray-800:      #1B2830;
+  --color-gray-900:      #0E161B;
+
+  /* === Typography === */
+  --font-family:         'Inter', 'Segoe UI', Arial, sans-serif;
+  --font-size-xs:        0.75rem;    /* 12px */
+  --font-size-sm:        0.8125rem;  /* 13px */
+  --font-size-base:      0.875rem;   /* 14px */
+  --font-size-md:        1rem;       /* 16px */
+  --font-size-lg:        1.125rem;   /* 18px */
+  --font-size-xl:        1.25rem;    /* 20px */
+  --font-size-2xl:       1.5rem;     /* 24px */
+  --font-size-3xl:       1.875rem;   /* 30px */
+  --line-height-base:    1.7;
+  --font-weight-normal:  400;
+  --font-weight-medium:  500;
+  --font-weight-semi:    600;
+  --font-weight-bold:    700;
+
+  /* === Spacing === */
+  --space-1:   0.25rem;   /* 4px  */
+  --space-2:   0.5rem;    /* 8px  */
+  --space-3:   0.75rem;   /* 12px */
+  --space-4:   1rem;      /* 16px */
+  --space-5:   1.25rem;   /* 20px */
+  --space-6:   1.5rem;    /* 24px */
+  --space-8:   2rem;      /* 32px */
+  --space-10:  2.5rem;    /* 40px */
+  --space-12:  3rem;      /* 48px */
+
+  /* === Border Radius === */
+  --radius-sm:   6px;
+  --radius-md:   8px;
+  --radius-lg:   12px;
+  --radius-xl:   16px;
+  --radius-full: 9999px;
+
+  /* === Borders === */
+  --border-width: 0.5px;
+  --border-color: var(--color-gray-200);
+  --border:       var(--border-width) solid var(--border-color);
+
+  /* === Shadows === */
+  --shadow-xs:   0 1px 2px 0 rgba(0,0,0,.05);
+  --shadow-sm:   0 1px 4px 0 rgba(0,0,0,.08);
+  --shadow-md:   0 4px 12px 0 rgba(0,0,0,.10);
+  --shadow-lg:   0 8px 24px 0 rgba(0,0,0,.12);
+  --shadow-xl:   0 16px 48px 0 rgba(0,0,0,.15);
+
+  /* === Layout === */
+  --sidebar-width:        240px;
+  --sidebar-collapsed:    64px;
+  --topbar-height:        60px;
+  --page-padding:         var(--space-6);
+
+  /* === Transitions === */
+  --transition-fast:      150ms ease;
+  --transition-base:      250ms ease;
+  --transition-slow:      400ms ease;
+
+  /* === Z-indexes === */
+  --z-sidebar:    100;
+  --z-topbar:     90;
+  --z-modal:      200;
+  --z-toast:      300;
+  --z-loader:     400;
+}
+
+/* === Dark Mode (auto) === */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-gray-50:   #0E161B;
+    --color-gray-100:  #1B2830;
+    --color-gray-200:  #2F3F4A;
+    --color-gray-300:  #4A5E6C;
+    --color-gray-400:  #6B7E8E;
+    --color-gray-500:  #9BAAB6;
+    --color-gray-600:  #C8D3DB;
+    --color-gray-700:  #E3E9ED;
+    --color-gray-800:  #F1F4F6;
+    --color-gray-900:  #F8FAFB;
+    --border-color:    #2F3F4A;
+    --color-white:     #1B2830;
+    --color-primary-bg:  #0F3829;
+    --color-primary-bg2: #0a2418;
+  }
+}
